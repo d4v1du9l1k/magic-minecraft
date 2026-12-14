@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "magicmod",
+  "version": "${version}",
+  "name": "Magic Mod",
+  "description": "Ein Zauberstab mit Mana-System und vier Zaubern: Feuerball, Heilung, Blinzeln und Blitz.",
+  "authors": ["DEIN NAME"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.magicmod.MagicMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
